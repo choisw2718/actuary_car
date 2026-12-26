@@ -1,0 +1,145 @@
+﻿fold,view,family,route,config,deviance,mae,oe,chosen
+1,full,lgb,direct,"{""direct"": {""candidate"": 0, ""steps"": [50]}}",79.3622252912,270.792878694,1.12126143098,False
+1,full,lgb,direct,"{""direct"": {""candidate"": 1, ""steps"": [60]}}",79.2408918622,266.131617771,1.16203079749,True
+1,full,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [1]}}",78.1848670097,281.802766396,1.01594144457,False
+1,full,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [1]}}",78.1804443211,281.783993974,1.01608859754,False
+1,full,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [1]}}",78.0592535583,281.398494622,1.01517721205,False
+1,full,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [1]}}",78.0539991427,281.377233994,1.01535299861,True
+1,full,mlp,direct,"{""direct"": {""candidate"": 0, ""steps"": [4, 6, 4]}}",79.0216776904,277.951291771,1.05933758279,False
+1,full,mlp,direct,"{""direct"": {""candidate"": 1, ""steps"": [4, 1, 4]}}",78.7879545754,282.358051807,1.02201593724,True
+1,full,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [5, 14, 14]}, ""severity"": {""candidate"": 0, ""steps"": [1, 4, 2]}}",78.4359828207,278.501509844,1.04592554551,False
+1,full,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [5, 14, 14]}, ""severity"": {""candidate"": 1, ""steps"": [2, 1, 2]}}",78.5193665542,281.996272275,1.01598960917,False
+1,full,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [3, 14, 14]}, ""severity"": {""candidate"": 0, ""steps"": [1, 4, 2]}}",78.3179280619,275.896774559,1.0680827257,True
+1,full,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [3, 14, 14]}, ""severity"": {""candidate"": 1, ""steps"": [2, 1, 2]}}",78.3932061034,279.218070005,1.03832709938,False
+1,bands,lgb,direct,"{""direct"": {""candidate"": 0, ""steps"": [37]}}",79.5626998811,276.487573117,1.07514368036,False
+1,bands,lgb,direct,"{""direct"": {""candidate"": 1, ""steps"": [32]}}",79.5435968984,274.44385925,1.09680296806,True
+1,bands,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [1]}}",78.946440741,283.348151009,1.01626988332,False
+1,bands,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [1]}}",78.9334209761,283.375772967,1.01596787363,True
+1,bands,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [1]}}",78.9787030398,283.237305513,1.01673857146,False
+1,bands,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [1]}}",78.9647493958,283.261982511,1.01645860734,False
+1,bands,mlp,direct,"{""direct"": {""candidate"": 0, ""steps"": [2, 2, 2]}}",79.2002813205,282.161401407,1.02750149218,True
+1,bands,mlp,direct,"{""direct"": {""candidate"": 1, ""steps"": [3, 2, 2]}}",79.3724904018,282.843319552,1.02491038086,False
+1,bands,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 0, ""steps"": [1, 1, 1]}}",79.2333962958,281.766502923,1.01961513595,False
+1,bands,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 1, ""steps"": [1, 1, 1]}}",79.2306338686,280.498759026,1.03040892669,False
+1,bands,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 0, ""steps"": [1, 1, 1]}}",79.1977750986,281.492795248,1.02087182269,False
+1,bands,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 1, ""steps"": [1, 1, 1]}}",79.1972651945,280.228738838,1.0316909096,True
+2,full,lgb,direct,"{""direct"": {""candidate"": 0, ""steps"": [44]}}",81.7942302141,276.270740895,1.15207839973,False
+2,full,lgb,direct,"{""direct"": {""candidate"": 1, ""steps"": [41]}}",81.6574459438,272.228781377,1.19246265536,True
+2,full,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [2]}}",80.275199273,286.426416818,1.04977082157,False
+2,full,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [1]}}",80.2627645092,287.22343919,1.04358083968,False
+2,full,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [2]}}",80.080468561,285.798715428,1.05062534875,False
+2,full,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [1]}}",80.0690850585,286.59664924,1.04439050964,True
+2,full,mlp,direct,"{""direct"": {""candidate"": 0, ""steps"": [2, 6, 4]}}",81.9200563556,293.283499562,1.01574671226,True
+2,full,mlp,direct,"{""direct"": {""candidate"": 1, ""steps"": [2, 6, 4]}}",82.195429752,286.647415018,1.06309992548,False
+2,full,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [7, 14, 14]}, ""severity"": {""candidate"": 0, ""steps"": [1, 1, 1]}}",81.5409847461,291.613497691,1.01263806543,False
+2,full,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [7, 14, 14]}, ""severity"": {""candidate"": 1, ""steps"": [3, 2, 3]}}",81.5323003651,289.411722375,1.03020545146,False
+2,full,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [14, 12, 13]}, ""severity"": {""candidate"": 0, ""steps"": [1, 1, 1]}}",81.3233802596,287.208907508,1.04555771767,False
+2,full,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [14, 12, 13]}, ""severity"": {""candidate"": 1, ""steps"": [3, 2, 3]}}",81.3187936315,285.045421823,1.06397941033,True
+2,bands,lgb,direct,"{""direct"": {""candidate"": 0, ""steps"": [45]}}",81.9894442844,283.562501328,1.08681185871,False
+2,bands,lgb,direct,"{""direct"": {""candidate"": 1, ""steps"": [22]}}",81.7627608977,281.478552695,1.11800187757,True
+2,bands,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [1]}}",80.9924491656,288.945232457,1.04097531267,False
+2,bands,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [1]}}",81.0138326506,288.93655934,1.04105623855,False
+2,bands,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [1]}}",80.8604387259,288.817438119,1.04116903641,True
+2,bands,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [1]}}",80.8826634563,288.814061713,1.04121240575,False
+2,bands,mlp,direct,"{""direct"": {""candidate"": 0, ""steps"": [5, 3, 2]}}",81.8092082816,287.727514806,1.04808344508,True
+2,bands,mlp,direct,"{""direct"": {""candidate"": 1, ""steps"": [3, 4, 3]}}",81.9154708337,288.130772422,1.04777508274,False
+2,bands,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 0, ""steps"": [1, 1, 2]}}",81.5669355223,287.636960595,1.0432417581,True
+2,bands,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 1, ""steps"": [1, 1, 2]}}",81.5804150045,286.99758493,1.04946389917,False
+2,bands,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 0, ""steps"": [1, 1, 2]}}",81.6142213294,287.652789165,1.04235461552,False
+2,bands,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 1, ""steps"": [1, 1, 2]}}",81.6283606626,287.009341125,1.04860061773,False
+3,full,lgb,direct,"{""direct"": {""candidate"": 0, ""steps"": [46]}}",77.9862101243,270.972662414,1.08964911476,False
+3,full,lgb,direct,"{""direct"": {""candidate"": 1, ""steps"": [74]}}",77.9070472994,265.17388092,1.13612284505,True
+3,full,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [34]}}",78.1529838656,271.230060407,1.07591443728,False
+3,full,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [16]}}",78.0705238561,272.43864216,1.06683658168,False
+3,full,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [34]}}",77.6176040621,270.843740438,1.07576834786,False
+3,full,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [16]}}",77.5439037511,271.984860737,1.06725381273,True
+3,full,mlp,direct,"{""direct"": {""candidate"": 0, ""steps"": [3, 3, 2]}}",78.8389839697,279.427292806,1.0266491658,False
+3,full,mlp,direct,"{""direct"": {""candidate"": 1, ""steps"": [3, 1, 2]}}",78.6881927259,283.202628072,0.996868285741,True
+3,full,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [14, 7, 10]}, ""severity"": {""candidate"": 0, ""steps"": [3, 3, 5]}}",78.3287985622,280.995671351,1.00379661563,False
+3,full,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [14, 7, 10]}, ""severity"": {""candidate"": 1, ""steps"": [3, 1, 2]}}",78.3029799826,283.879113061,0.980722432332,False
+3,full,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 0, ""steps"": [3, 3, 5]}}",77.8648389463,282.194121623,0.991835546584,False
+3,full,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 1, ""steps"": [3, 1, 2]}}",77.8464844448,285.085846266,0.969204727734,True
+3,bands,lgb,direct,"{""direct"": {""candidate"": 0, ""steps"": [34]}}",78.8162843359,275.345065571,1.05517789314,True
+3,bands,lgb,direct,"{""direct"": {""candidate"": 1, ""steps"": [32]}}",79.1040646583,273.431895442,1.07580015274,False
+3,bands,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [46]}}",78.7866553819,276.805506802,1.03760107337,True
+3,bands,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [24]}}",78.9842019174,276.301710679,1.04423062443,False
+3,bands,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [46]}}",78.9800296497,276.864201079,1.03635287631,False
+3,bands,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [24]}}",79.1745980604,276.258170554,1.04377526656,False
+3,bands,mlp,direct,"{""direct"": {""candidate"": 0, ""steps"": [3, 3, 3]}}",79.1155419647,282.375257228,0.9922581442,False
+3,bands,mlp,direct,"{""direct"": {""candidate"": 1, ""steps"": [3, 3, 3]}}",79.0519780864,282.31354303,0.997820246596,True
+3,bands,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [13, 14, 14]}, ""severity"": {""candidate"": 0, ""steps"": [1, 2, 1]}}",79.0225980173,281.138031414,0.999220988425,True
+3,bands,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [13, 14, 14]}, ""severity"": {""candidate"": 1, ""steps"": [2, 2, 2]}}",79.0405555336,281.778325974,0.99350435404,False
+3,bands,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 0, ""steps"": [1, 2, 1]}}",79.0474203261,281.115535852,0.999094869896,False
+3,bands,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 1, ""steps"": [2, 2, 2]}}",79.0678055016,281.746072237,0.993441080652,False
+4,full,lgb,direct,"{""direct"": {""candidate"": 0, ""steps"": [36]}}",87.3322845552,308.152285621,1.42916317473,False
+4,full,lgb,direct,"{""direct"": {""candidate"": 1, ""steps"": [49]}}",87.0536422453,303.258969655,1.48078937819,True
+4,full,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [1]}}",86.6244908845,314.620568301,1.33308551323,False
+4,full,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [16]}}",86.5207826881,308.795349432,1.3976840338,False
+4,full,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [1]}}",86.2153955028,314.024082901,1.33373980779,False
+4,full,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [16]}}",86.1327275367,308.208107413,1.39866227635,True
+4,full,mlp,direct,"{""direct"": {""candidate"": 0, ""steps"": [2, 7, 2]}}",89.6737376054,323.702857068,1.26482554241,True
+4,full,mlp,direct,"{""direct"": {""candidate"": 1, ""steps"": [5, 7, 3]}}",89.7390828887,325.653191711,1.24439378649,False
+4,full,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [6, 14, 13]}, ""severity"": {""candidate"": 0, ""steps"": [1, 2, 1]}}",88.7511213773,321.850682984,1.27078995814,False
+4,full,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [6, 14, 13]}, ""severity"": {""candidate"": 1, ""steps"": [1, 4, 1]}}",88.8707142047,320.773515763,1.27923954868,False
+4,full,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [6, 14, 14]}, ""severity"": {""candidate"": 0, ""steps"": [1, 2, 1]}}",87.9181876933,320.464481421,1.28014405015,True
+4,full,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [6, 14, 14]}, ""severity"": {""candidate"": 1, ""steps"": [1, 4, 1]}}",88.0484442907,319.491847616,1.2876073875,False
+4,bands,lgb,direct,"{""direct"": {""candidate"": 0, ""steps"": [52]}}",87.6396561329,312.913926772,1.37152759927,False
+4,bands,lgb,direct,"{""direct"": {""candidate"": 1, ""steps"": [61]}}",87.5787216786,311.695668602,1.38392879383,True
+4,bands,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [1]}}",87.0538717555,316.043610495,1.33271919676,False
+4,bands,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [1]}}",87.075753521,316.017587267,1.33295506125,False
+4,bands,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [1]}}",86.5852883411,315.933182326,1.33314471673,True
+4,bands,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [1]}}",86.6087527343,315.910913211,1.33334603853,False
+4,bands,mlp,direct,"{""direct"": {""candidate"": 0, ""steps"": [3, 3, 3]}}",87.0568719682,316.77293483,1.325160765,True
+4,bands,mlp,direct,"{""direct"": {""candidate"": 1, ""steps"": [3, 4, 5]}}",87.1519999542,316.509045533,1.32889381353,False
+4,bands,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 0, ""steps"": [2, 3, 2]}}",86.5144915612,315.481546512,1.33396455027,False
+4,bands,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 1, ""steps"": [2, 3, 2]}}",86.542906646,316.292725809,1.32484147192,False
+4,bands,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 0, ""steps"": [2, 3, 2]}}",86.3779354169,315.131681877,1.33699581104,True
+4,bands,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 1, ""steps"": [2, 3, 2]}}",86.406066876,315.946534194,1.32780013901,False
+5,full,lgb,direct,"{""direct"": {""candidate"": 0, ""steps"": [32]}}",73.9712252081,260.275561984,0.947232077142,True
+5,full,lgb,direct,"{""direct"": {""candidate"": 1, ""steps"": [39]}}",74.1018999571,254.914247755,0.98632275831,False
+5,full,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [3]}}",74.0161657661,266.443941836,0.889247667353,False
+5,full,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [11]}}",73.9071173514,262.393756446,0.91704995514,False
+5,full,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [3]}}",73.8004120459,265.842816309,0.889502999845,False
+5,full,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [11]}}",73.6816814039,261.788627335,0.917443020411,True
+5,full,mlp,direct,"{""direct"": {""candidate"": 0, ""steps"": [2, 1, 1]}}",74.2526295947,263.841656071,0.920352455545,True
+5,full,mlp,direct,"{""direct"": {""candidate"": 1, ""steps"": [1, 1, 1]}}",74.2722396991,267.215793431,0.896533056421,False
+5,full,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [14, 11, 13]}, ""severity"": {""candidate"": 0, ""steps"": [3, 2, 2]}}",73.7695051573,265.438165519,0.899018871438,True
+5,full,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [14, 11, 13]}, ""severity"": {""candidate"": 1, ""steps"": [2, 2, 1]}}",73.8652593983,266.445607543,0.892405068913,False
+5,full,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [11, 14, 13]}, ""severity"": {""candidate"": 0, ""steps"": [3, 2, 2]}}",73.8845356545,266.379167987,0.890187776005,False
+5,full,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [11, 14, 13]}, ""severity"": {""candidate"": 1, ""steps"": [2, 2, 1]}}",74.0011996945,267.492728118,0.883032597954,False
+5,bands,lgb,direct,"{""direct"": {""candidate"": 0, ""steps"": [39]}}",74.3600867223,264.414475242,0.916264075738,True
+5,bands,lgb,direct,"{""direct"": {""candidate"": 1, ""steps"": [59]}}",74.6172005458,263.218224255,0.921726012248,False
+5,bands,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [26]}}",74.1555212735,266.054780577,0.900964565245,False
+5,bands,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [8]}}",74.2422167414,266.845988757,0.895842651898,False
+5,bands,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [26]}}",73.9994443528,265.798809945,0.901963855959,True
+5,bands,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [8]}}",74.0949169396,266.695355363,0.89619774817,False
+5,bands,mlp,direct,"{""direct"": {""candidate"": 0, ""steps"": [4, 4, 4]}}",74.4999064105,267.437038444,0.889541167648,False
+5,bands,mlp,direct,"{""direct"": {""candidate"": 1, ""steps"": [5, 5, 5]}}",74.45189606,267.850444394,0.886115192658,True
+5,bands,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 0, ""steps"": [3, 3, 2]}}",73.978898118,267.914548053,0.883592717494,False
+5,bands,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 1, ""steps"": [2, 2, 2]}}",73.9822405434,268.28850893,0.880778661323,False
+5,bands,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 0, ""steps"": [3, 3, 2]}}",73.9400285143,267.709409904,0.884782087587,True
+5,bands,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 1, ""steps"": [2, 2, 2]}}",73.9453686998,268.095037468,0.881887643079,False
+0,full,lgb,direct,"{""direct"": {""candidate"": 0, ""steps"": [60]}}",81.3060010446,288.14309516,1.23751366077,True
+0,full,lgb,direct,"{""direct"": {""candidate"": 1, ""steps"": [53]}}",81.756658844,284.284308818,1.27816801699,False
+0,full,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [10]}}",80.9833102383,293.333227164,1.17708794084,False
+0,full,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [18]}}",81.3096904448,289.910243712,1.20969386226,False
+0,full,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [10]}}",80.7568855259,292.850203945,1.17760776247,True
+0,full,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [18]}}",81.0766745458,289.425516055,1.21038050026,False
+0,full,mlp,direct,"{""direct"": {""candidate"": 0, ""steps"": [1, 1, 1]}}",83.2444305905,301.225319447,1.12515792229,True
+0,full,mlp,direct,"{""direct"": {""candidate"": 1, ""steps"": [2, 6, 1]}}",83.3275862672,301.947557527,1.11311658635,False
+0,full,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [14, 14, 9]}, ""severity"": {""candidate"": 0, ""steps"": [2, 1, 5]}}",82.3373842695,305.462828344,1.07550642594,False
+0,full,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [14, 14, 9]}, ""severity"": {""candidate"": 1, ""steps"": [2, 8, 3]}}",82.3917915972,302.769102916,1.09481080051,False
+0,full,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 0, ""steps"": [2, 1, 5]}}",82.2744920863,300.231101805,1.11370018102,True
+0,full,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 1, ""steps"": [2, 8, 3]}}",82.3802840102,297.748411947,1.13267859419,False
+0,bands,lgb,direct,"{""direct"": {""candidate"": 0, ""steps"": [57]}}",82.3670224928,293.801524159,1.18534430477,True
+0,bands,lgb,direct,"{""direct"": {""candidate"": 1, ""steps"": [51]}}",82.5115403773,292.404945164,1.20091920511,False
+0,bands,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [1]}}",82.6734275137,297.58785069,1.15273241939,False
+0,bands,lgb,split,"{""frequency"": {""candidate"": 0, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [1]}}",82.667223455,297.54262061,1.15316349237,False
+0,bands,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 0, ""steps"": [1]}}",82.4787129717,297.49441283,1.15264426247,False
+0,bands,lgb,split,"{""frequency"": {""candidate"": 1, ""steps"": [125]}, ""severity"": {""candidate"": 1, ""steps"": [1]}}",82.4730010821,297.448605116,1.15307959998,True
+0,bands,mlp,direct,"{""direct"": {""candidate"": 0, ""steps"": [3, 3, 3]}}",82.5295630925,297.409745987,1.15006420681,True
+0,bands,mlp,direct,"{""direct"": {""candidate"": 1, ""steps"": [4, 4, 5]}}",82.5700669109,297.08166484,1.15239880839,False
+0,bands,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [13, 14, 14]}, ""severity"": {""candidate"": 0, ""steps"": [2, 3, 2]}}",81.9728755023,296.384792404,1.15353328423,False
+0,bands,mlp,split,"{""frequency"": {""candidate"": 0, ""steps"": [13, 14, 14]}, ""severity"": {""candidate"": 1, ""steps"": [3, 3, 3]}}",82.0161416545,296.121064406,1.15666686134,False
+0,bands,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 0, ""steps"": [2, 3, 2]}}",81.9208154379,296.285266624,1.15392121983,True
+0,bands,mlp,split,"{""frequency"": {""candidate"": 1, ""steps"": [14, 14, 14]}, ""severity"": {""candidate"": 1, ""steps"": [3, 3, 3]}}",81.9601061235,296.018832387,1.15705474884,False

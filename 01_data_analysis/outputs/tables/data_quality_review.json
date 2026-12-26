@@ -1,0 +1,102 @@
+{
+  "policy_rows": 677991,
+  "claim_rows": 26444,
+  "claiming_policy_rows": 24944,
+  "exposure_years": 358482.8354629838,
+  "loss_amount_total": 59909216.5,
+  "exposure_min_years": 0.00273224043715847,
+  "exposure_max_years": 2.01,
+  "policies_exposure_over_one_year": 1224,
+  "policies_exposure_under_30_days": 114792,
+  "policies_with_five_or_more_claims": 8,
+  "rows_with_repeated_policy_and_claim_amount": 464,
+  "additional_rows_with_repeated_policy_and_claim_amount": 235,
+  "risk_values_outside_documented_bounds": {
+    "driver_age_below_18": 0,
+    "vehicle_age_below_zero": 0,
+    "bonus_malus_outside_50_to_350": 0,
+    "density_below_zero": 0,
+    "area_outside_A_to_F": 0
+  },
+  "claim_amount_mode": 1204.0,
+  "claim_amount_mode_rows": 4792,
+  "claim_amount_max": 4075400.56,
+  "top_one_pct_claim_count_rounded_up": 265,
+  "top_one_pct_share_of_total_loss_pct": 38.013990284783645,
+  "claim_amount_cap_p99_9": 152223.24082000018,
+  "groups_by_factor": {
+    "area": {
+      "groups": 6,
+      "claim_rows_min": 774,
+      "groups_under_30_claims": 0,
+      "groups_pure_premium_half_width_over_30pct_or_undefined": 1
+    },
+    "area_by_broad_driver_age": {
+      "groups": 18,
+      "claim_rows_min": 100,
+      "groups_under_30_claims": 0,
+      "groups_pure_premium_half_width_over_30pct_or_undefined": 10
+    },
+    "bonus_malus": {
+      "groups": 5,
+      "claim_rows_min": 1256,
+      "groups_under_30_claims": 0,
+      "groups_pure_premium_half_width_over_30pct_or_undefined": 1
+    },
+    "density": {
+      "groups": 4,
+      "claim_rows_min": 5977,
+      "groups_under_30_claims": 0,
+      "groups_pure_premium_half_width_over_30pct_or_undefined": 1
+    },
+    "driver_age": {
+      "groups": 7,
+      "claim_rows_min": 992,
+      "groups_under_30_claims": 0,
+      "groups_pure_premium_half_width_over_30pct_or_undefined": 2
+    },
+    "region": {
+      "groups": 22,
+      "claim_rows_min": 38,
+      "groups_under_30_claims": 0,
+      "groups_pure_premium_half_width_over_30pct_or_undefined": 10
+    },
+    "region_by_broad_driver_age": {
+      "groups": 66,
+      "claim_rows_min": 3,
+      "groups_under_30_claims": 12,
+      "groups_pure_premium_half_width_over_30pct_or_undefined": 47
+    },
+    "region_by_driver_age": {
+      "groups": 154,
+      "claim_rows_min": 0,
+      "groups_under_30_claims": 55,
+      "groups_pure_premium_half_width_over_30pct_or_undefined": 126
+    },
+    "vehicle_age": {
+      "groups": 5,
+      "claim_rows_min": 1664,
+      "groups_under_30_claims": 0,
+      "groups_pure_premium_half_width_over_30pct_or_undefined": 1
+    }
+  },
+  "portfolio_bootstrap_replicates": 2000,
+  "portfolio_bootstrap_seed": 20261226,
+  "portfolio_bootstrap": {
+    "frequency": {
+      "estimate": 0.07376643282194344,
+      "lower_95pct": 0.07285640258471723,
+      "upper_95pct": 0.0747296586010138
+    },
+    "severity": {
+      "estimate": 2265.5126493722582,
+      "lower_95pct": 1975.5440904172128,
+      "upper_95pct": 2638.507007019641
+    },
+    "observed_pure_premium": {
+      "estimate": 167.1187866571818,
+      "lower_95pct": 145.26516998649032,
+      "upper_95pct": 194.24937061036337
+    }
+  }
+}

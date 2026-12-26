@@ -1,0 +1,14 @@
+{
+  "lock": "63987323f998e6db6df24238201aca42b4509fa7f2afb0badab9de9cd3e878a3",
+  "permutation_seed": 260317,
+  "repeats": 5,
+  "permutation_population": 135598,
+  "profile_seed": 260318,
+  "profile_n": 12000,
+  "models": {
+    "lgb": "lgb_full_split",
+    "mlp": "mlp_full_split"
+  },
+  "profile_weight": "Exposure",
+  "interpretation": "Marginal associations only. Factor dependence is not preserved."
+}

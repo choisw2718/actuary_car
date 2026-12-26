@@ -1,0 +1,259 @@
+{
+  "input": {
+    "sha256": {
+      "claims.parquet": "dfdbfdcd830a443f57e82ca495c76e0f9bb76649381c832792b588c5ed720b7e",
+      "policies.parquet": "dfd0273411a45876aaba9bd1abfa3bb7ba6f4ef47304d5fcb00118956329d14a",
+      "policy_split.parquet": "0b5b405dfdc1f17d002eb8c96e121c4d5fc60c925c9d7c71119563748b47aaca"
+    },
+    "source": "e51f30edc0b8dbfe096cad2d0967d42ce3707f63",
+    "split": "b149cef01c5144fc526f85bf66627839652951caa7ed63df4577e7b7cc574258",
+    "folds": "229a426ab492ceac0bf51e1e172743fa97f7b2325cc0a29502cb934a4106da4b",
+    "fold_seed": 20261229,
+    "development": 542393,
+    "holdout": 135598,
+    "development_claims": 21194,
+    "total_exposure": 286751.61366569356,
+    "total_loss": 43446115.08,
+    "no_claim_fraction": 0.9631466482790154,
+    "positive_claim_quantiles": {
+      "0.5": 1172.0,
+      "0.9": 2765.1090000000017,
+      "0.99": 16949.435899999986,
+      "0.999": 149651.6526700088,
+      "1": 1301172.6
+    },
+    "feature_counts": {
+      "DrivAge": 83,
+      "VehAge": 77,
+      "BonusMalus": 112,
+      "Density": 1606,
+      "VehPower": 12,
+      "VehBrand": 11,
+      "VehGas": 2,
+      "Area": 6,
+      "Region": 22
+    }
+  },
+  "signature": "8022b9bf97cb6dbdfef3992d536cb9e50ee16ebe9c6e8d11baa607c197c3f037",
+  "versions": {
+    "python": "3.11.4",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "lightgbm": "4.6.0"
+  },
+  "program_sha256": {
+    "data3.py": "b6ecaeb50d9d32fa54a9c644f61ee9cff32ad23aa665a69811c395188b0ea2d4",
+    "learners.py": "9a2a03770c09705bb7ce20150ad6d08deee5b0ce24a15607fe1de1cd4ccbe5d4",
+    "train.py": "80f4d7cb0f6559e965c18329626835c1ef4d8df10a862646f9cb8aae9bfd01f2",
+    "freeze.py": "9a8be109c692d94c6f6f3b7ff0b9c4de50618e5dcc4c8adc564a9f66274781d9"
+  },
+  "budget": {
+    "lgb": [
+      {
+        "leaves": 7,
+        "min_contracts": 2400,
+        "min_claims": 180,
+        "rate": 0.06,
+        "l2": 10.0
+      },
+      {
+        "leaves": 15,
+        "min_contracts": 800,
+        "min_claims": 80,
+        "rate": 0.045,
+        "l2": 5.0
+      }
+    ],
+    "mlp": [
+      {
+        "width": 12,
+        "rate": 0.011,
+        "l2": 0.0015
+      },
+      {
+        "width": 24,
+        "rate": 0.006,
+        "l2": 0.0005
+      }
+    ]
+  },
+  "limits": {
+    "lgb": 125,
+    "mlp": 14
+  },
+  "patience": {
+    "lgb": 14,
+    "mlp": 3
+  },
+  "mlp_seeds": [
+    71,
+    193,
+    887
+  ],
+  "model_sha256": {
+    "lgb_full_1.json": "e0e5f6df1a3765cde8ee220619db8d86a9c66525996216c271a9e5ea54874298",
+    "mlp_full_1.json": "9008c358fb29b36fdd79bf1400bdc646dc9885cee0890630c2e364d027b1ad16",
+    "lgb_bands_1.json": "5b0f112f845689f724bfc44d9f070a7537ceda77b32baa8e4238a8471a87d2ca",
+    "mlp_bands_1.json": "3eaf89326ba466f56314e9bcb2f11707e780a54236742f5d4d04ef8c56acb8ba",
+    "lgb_no_bonus_1.json": "f48b42944c3988b74da40062adf25d5e16a06f64774172a6ff67b88bc4ab27ca",
+    "mlp_no_bonus_1.json": "4b070255614d1846f259328628dd8c9a00bb2d3a64c36f91c0496d57655f9d96",
+    "lgb_full_2.json": "177995279aa50da6575f8d39f06847e46e435afeab7293ac535701be76924faf",
+    "mlp_full_2.json": "dff804bcb03599dac04d1a02565726a1b4d97d6a4296f11ba308ccde07c85ccc",
+    "lgb_bands_2.json": "d46716ee5d89cc77a7178a38115a49793dca7f50a9c0531a24cb36f638a799ff",
+    "mlp_bands_2.json": "fa1afa618e0e27fdc6866a374a838bbc5829ccd50398c543720dc3e8fd8c84c2",
+    "lgb_no_bonus_2.json": "92356a847c50bb84f38e9c609c6c6fd40ab860a20f38eaa91c0459c7ad4f9dd1",
+    "mlp_no_bonus_2.json": "50e53a67e8509bf81b398a4b77a1196f3c38e849f462ee668b5dfb11a9fcb81f",
+    "lgb_full_3.json": "2823a82f66be1bbbf3573c480a418434b733b180f197d08afc081ac4c3201c58",
+    "mlp_full_3.json": "63d7f79c59fc0f8f8fe74cc7bf02c482846c3edc7ea798135b6eda90167d64c9",
+    "lgb_bands_3.json": "852c20cd2679d110cdcf1e8aacd7a4847c39d62c6b4a23ec156d01fd69f89045",
+    "mlp_bands_3.json": "60839edd94d10ae7c147a36fdfe4b6d14e4a291bcb9e25a05301233e832a0fb5",
+    "lgb_no_bonus_3.json": "f2892fb62193dfbf61de0e2f6221e9dc5699fb81963f3ce59d44acc46e79acf8",
+    "mlp_no_bonus_3.json": "59e57d0e4aef6c28154ff669b9d90ef1e4d1bb0f51693271d0942f5b86cf5882",
+    "lgb_full_4.json": "b942586ede98105f08f44a80600c6ff2f178bc2aba0736cf041993aff47d9013",
+    "mlp_full_4.json": "1b58f66dab9409cb3ac9753db0daa07e7d5c419c1e7a1f216de7f47bacdff693",
+    "lgb_bands_4.json": "f3a694d7cb7d6731e8323a1a345d0af060a36a5e4b249f730dfdef31b3a059d0",
+    "mlp_bands_4.json": "67231eb647ce194facf6f6e20216314e591eebed6f1a118115833fe2417b05d7",
+    "lgb_no_bonus_4.json": "e61a536a2444968ecb5387777ffd520cb62f9d82ceca5be5076f94f0827fc169",
+    "mlp_no_bonus_4.json": "6ccab0be1fbb5c1adb4ae41ed64bcb578ba1e3b32dd22c030e0e28b57b430577",
+    "lgb_full_5.json": "7f56bcd6b953b072edf1f78c62937a73e703a2b941b45e60eee4104d2a241d75",
+    "mlp_full_5.json": "28c62212186aa6ff429990e28248d5e3b89efbd2af2c095ede416ba2b754bb0e",
+    "lgb_bands_5.json": "3f8b8281baf3e4e6183db0289af26a0d06586ef97b3b13e18ecd5c78d171a684",
+    "mlp_bands_5.json": "0ea8365d4dc999bffd3c0ffc0f780f6dbfc1655bab778a0d2aa7fcdb825457df",
+    "lgb_no_bonus_5.json": "ccba841c55918084c309c2d632c2b5beb7e4540cae6b55d33c02e8f234efe043",
+    "mlp_no_bonus_5.json": "f429031ac800f2829b69fcb4bb80b5625a52e648a4a9b509fcee200b9d9a782c",
+    "lgb_full_0.json": "e0e395984d4aa2ee81148e226dcd6ea272e2528a2b5af3faab3f20c6483475b2",
+    "mlp_full_0.json": "0d14be98d9466e67b05680f8bdf788656fd311ddb1cd6b186d8201eb043de678",
+    "lgb_bands_0.json": "47a55291e7823b09a1a9b6314976cab054d89d5e17c01d2cd0bef7f5039d9bfa",
+    "mlp_bands_0.json": "facf7e982566575fccb026ddf5ed6bcfce12151b5923dd923e9bbdcfee199249"
+  },
+  "data_sha256": {
+    "development_oof.parquet": "a370a51c75c9278a4f76f966ac1a27de01f0244b0872f97d06648a8601496af8",
+    "development_oof_seeds.parquet": "f50467245f8937127d63baa5f420fa1fa54528cc3c7bd4fd36515e3a4d8c3351",
+    "holdout_predictions.parquet": "ce3fb0ec5b2992dbed1cdfa83c9290ccc30e7341d90c5ffb4513d74fe9c80fda",
+    "holdout_predictions_seeds.parquet": "c4e1b12864014d6516cd59b9179c04d568c1dba94a377203f733f833833afaac"
+  },
+  "rule": [
+    "full only",
+    "pooled OOF Tweedie p=1.5",
+    "exposure MAE",
+    "direct first"
+  ],
+  "scores": [
+    {
+      "model": "lgb_full_direct",
+      "fold": 0,
+      "contracts": 542393,
+      "exposure": 286751.61366569356,
+      "claims": 21194,
+      "actual": 43446115.08,
+      "expected": 38699173.65533317,
+      "observed_premium": 151.5113185401328,
+      "premium": 134.9571259970317,
+      "oe": 1.122662604296013,
+      "deviance": 77.89075696414868,
+      "mae": 269.774319234686
+    },
+    {
+      "model": "lgb_full_split",
+      "fold": 0,
+      "contracts": 542393,
+      "exposure": 286751.61366569356,
+      "claims": 21194,
+      "actual": 43446115.08,
+      "expected": 41896256.60440642,
+      "observed_premium": 151.5113185401328,
+      "premium": 146.10643709663913,
+      "oe": 1.0369927674022927,
+      "deviance": 77.0834315446007,
+      "mae": 277.8399563780699
+    },
+    {
+      "model": "lgb_bands_direct",
+      "fold": 0,
+      "contracts": 542393,
+      "exposure": 286751.61366569356,
+      "claims": 21194,
+      "actual": 43446115.08,
+      "expected": 41088176.12006284,
+      "observed_premium": 151.5113185401328,
+      "premium": 143.28838674981293,
+      "oe": 1.0573872871126495,
+      "deviance": 78.33936253689743,
+      "mae": 278.0094673909865
+    },
+    {
+      "model": "lgb_bands_split",
+      "fold": 0,
+      "contracts": 542393,
+      "exposure": 286751.61366569356,
+      "claims": 21194,
+      "actual": 43446115.08,
+      "expected": 42844967.98292883,
+      "observed_premium": 151.5113185401328,
+      "premium": 149.41491500333524,
+      "oe": 1.0140307514597908,
+      "deviance": 78.00165305723304,
+      "mae": 282.45722510772714
+    },
+    {
+      "model": "mlp_full_direct",
+      "fold": 0,
+      "contracts": 542393,
+      "exposure": 286751.61366569356,
+      "claims": 21194,
+      "actual": 43446115.08,
+      "expected": 41170154.580768764,
+      "observed_premium": 151.5113185401328,
+      "premium": 143.57427340850666,
+      "oe": 1.0552818060171767,
+      "deviance": 78.64228007743365,
+      "mae": 277.8634642143408
+    },
+    {
+      "model": "mlp_full_split",
+      "fold": 0,
+      "contracts": 542393,
+      "exposure": 286751.61366569356,
+      "claims": 21194,
+      "actual": 43446115.08,
+      "expected": 43413902.13168576,
+      "observed_premium": 151.5113185401328,
+      "premium": 151.3989810787932,
+      "oe": 1.0007419961517516,
+      "deviance": 77.81830996258138,
+      "mae": 282.99487263640333
+    },
+    {
+      "model": "mlp_bands_direct",
+      "fold": 0,
+      "contracts": 542393,
+      "exposure": 286751.61366569356,
+      "claims": 21194,
+      "actual": 43446115.08,
+      "expected": 43348576.393132895,
+      "observed_premium": 151.5113185401328,
+      "premium": 151.17116810254603,
+      "oe": 1.002250101271666,
+      "deviance": 78.42831252158568,
+      "mae": 284.0211387234151
+    },
+    {
+      "model": "mlp_bands_split",
+      "fold": 0,
+      "contracts": 542393,
+      "exposure": 286751.61366569356,
+      "claims": 21194,
+      "actual": 43446115.08,
+      "expected": 43292193.55324369,
+      "observed_premium": 151.5113185401328,
+      "premium": 150.97454204291054,
+      "oe": 1.0035554106669833,
+      "deviance": 78.1276352520313,
+      "mae": 283.0907186909944
+    }
+  ],
+  "selected": {
+    "lgb": "lgb_full_split",
+    "mlp": "mlp_full_split"
+  }
+}

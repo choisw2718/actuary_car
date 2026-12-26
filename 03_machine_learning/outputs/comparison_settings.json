@@ -1,0 +1,58 @@
+{
+  "lock": "63987323f998e6db6df24238201aca42b4509fa7f2afb0badab9de9cd3e878a3",
+  "repetitions": 2000,
+  "seed": 20261231,
+  "unit": "IDpol",
+  "method": "paired percentile 95%, pointwise, fixed models",
+  "primary": [
+    {
+      "contrast": "primary",
+      "left": "lgb_full_split",
+      "right": "poisson_gamma_glm",
+      "metric": "deviance",
+      "estimate": -1.414883844417247,
+      "low": -3.4378643119926493,
+      "high": 0.19061235163221374,
+      "bootstrap_sd": 0.9446439966612187,
+      "includes_zero": true
+    },
+    {
+      "contrast": "primary",
+      "left": "lgb_full_split",
+      "right": "limited_plus_excess_p999",
+      "metric": "deviance",
+      "estimate": -0.6324691064359911,
+      "low": -3.499029813597007,
+      "high": 2.322489546186244,
+      "bootstrap_sd": 1.4589158991764926,
+      "includes_zero": true
+    },
+    {
+      "contrast": "primary",
+      "left": "mlp_full_split",
+      "right": "poisson_gamma_glm",
+      "metric": "deviance",
+      "estimate": 2.516772495035852,
+      "low": -1.984654660872712,
+      "high": 8.828363993685647,
+      "bootstrap_sd": 2.8539019490829336,
+      "includes_zero": true
+    },
+    {
+      "contrast": "primary",
+      "left": "mlp_full_split",
+      "right": "limited_plus_excess_p999",
+      "metric": "deviance",
+      "estimate": 3.2991872330171077,
+      "low": -2.3424792474343645,
+      "high": 11.02912148330795,
+      "bootstrap_sd": 3.5452298843396264,
+      "includes_zero": true
+    }
+  ],
+  "baseline_sha256": {
+    "holdout_predictions.parquet": "c6f84861cf2dba26444dc7507023851684bd71fc38d22dc37bad837500028d13",
+    "credibility\\holdout_rate_predictions.parquet": "48a20a473ba006f047bb45df188788210f21b0ff75aa2051b95300ed6184ae96",
+    "credibility\\comparison.csv": "270509466fef3088df7185fe69e6c9e2e08024a161d17ad3709923fb9adf7ef5"
+  }
+}

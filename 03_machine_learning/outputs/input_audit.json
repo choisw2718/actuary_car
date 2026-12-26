@@ -1,0 +1,35 @@
+{
+  "sha256": {
+    "claims.parquet": "dfdbfdcd830a443f57e82ca495c76e0f9bb76649381c832792b588c5ed720b7e",
+    "policies.parquet": "dfd0273411a45876aaba9bd1abfa3bb7ba6f4ef47304d5fcb00118956329d14a",
+    "policy_split.parquet": "0b5b405dfdc1f17d002eb8c96e121c4d5fc60c925c9d7c71119563748b47aaca"
+  },
+  "source": "e51f30edc0b8dbfe096cad2d0967d42ce3707f63",
+  "split": "b149cef01c5144fc526f85bf66627839652951caa7ed63df4577e7b7cc574258",
+  "folds": "229a426ab492ceac0bf51e1e172743fa97f7b2325cc0a29502cb934a4106da4b",
+  "fold_seed": 20261229,
+  "development": 542393,
+  "holdout": 135598,
+  "development_claims": 21194,
+  "total_exposure": 286751.61366569356,
+  "total_loss": 43446115.08,
+  "no_claim_fraction": 0.9631466482790154,
+  "positive_claim_quantiles": {
+    "0.5": 1172.0,
+    "0.9": 2765.1090000000017,
+    "0.99": 16949.435899999986,
+    "0.999": 149651.6526700088,
+    "1": 1301172.6
+  },
+  "feature_counts": {
+    "DrivAge": 83,
+    "VehAge": 77,
+    "BonusMalus": 112,
+    "Density": 1606,
+    "VehPower": 12,
+    "VehBrand": 11,
+    "VehGas": 2,
+    "Area": 6,
+    "Region": 22
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "source_revision": "e51f30edc0b8dbfe096cad2d0967d42ce3707f63",
+  "source_sha256": {
+    "freMTPL2freq.rda": "61c079d31e76a4f09045326ccdbcab0180c32c90f7f42d7bb05192700797cb1f",
+    "freMTPL2sev.rda": "3bcf875b67ad23268698ad3e330365c4a4f41918e125f40d3a325786fa40e793"
+  },
+  "policy_rows": 677991,
+  "policy_columns": [
+    "IDpol",
+    "ClaimNb",
+    "Exposure",
+    "VehPower",
+    "VehAge",
+    "DrivAge",
+    "BonusMalus",
+    "VehBrand",
+    "VehGas",
+    "Area",
+    "Density",
+    "Region"
+  ],
+  "policy_missing_by_column": {
+    "IDpol": 0,
+    "ClaimNb": 0,
+    "Exposure": 0,
+    "VehPower": 0,
+    "VehAge": 0,
+    "DrivAge": 0,
+    "BonusMalus": 0,
+    "VehBrand": 0,
+    "VehGas": 0,
+    "Area": 0,
+    "Density": 0,
+    "Region": 0
+  },
+  "claim_rows": 26444,
+  "claim_columns": [
+    "IDpol",
+    "ClaimAmount"
+  ],
+  "claim_missing_by_column": {
+    "IDpol": 0,
+    "ClaimAmount": 0
+  },
+  "exposure_years_positive_finite": 358482.8354629838,
+  "policies_invalid_exposure": 0,
+  "policies_exposure_over_one_year": 1224,
+  "invalid_recorded_claim_counts": 0,
+  "recorded_claims": 26444,
+  "policies_with_recorded_claims": 24944,
+  "policies_with_linked_claims": 24944,
+  "linked_claim_rows": 26444,
+  "unlinked_claim_rows": 0,
+  "positive_claim_amount_rows": 26444,
+  "linked_positive_claim_amount_rows": 26444,
+  "zero_claim_amount_rows": 0,
+  "negative_claim_amount_rows": 0,
+  "missing_or_nonfinite_claim_amount_rows": 0,
+  "policies_claim_count_mismatch": 0,
+  "policies_recorded_claim_count_above_linked": 0,
+  "policies_linked_claim_count_above_recorded": 0,
+  "policies_with_recorded_claims_but_no_linked_rows": 0,
+  "policies_with_linked_rows_but_zero_recorded_claims": 0,
+  "exposure_years_of_count_mismatch_policies": 0.0
+}

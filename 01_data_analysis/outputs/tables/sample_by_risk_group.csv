@@ -1,0 +1,204 @@
+factor,group,policy_rows,exposure_years,recorded_claims,linked_claim_rows,linked_positive_claim_rows,count_mismatch_policies
+driver_age,18-24,30196,12487.371085,2011.000000,2011,2011,0
+driver_age,25-34,140944,64597.364437,4973.000000,4973,4973,0
+driver_age,35-44,170573,87386.832517,6192.000000,6192,6192,0
+driver_age,45-54,164028,89847.996483,6802.000000,6802,6802,0
+driver_age,55-64,99091,56174.491112,3602.000000,3602,3602,0
+driver_age,65-74,50818,32205.450968,1872.000000,1872,1872,0
+driver_age,75+,22341,15783.328863,992.000000,992,992,0
+vehicle_age,0-2,188140,79171.135348,5747.000000,5747,5747,0
+vehicle_age,11-15,134059,77987.995407,5680.000000,5680,5680,0
+vehicle_age,16+,51717,30282.344571,1664.000000,1664,1664,0
+vehicle_age,3-5,132488,72038.123776,5344.000000,5344,5344,0
+vehicle_age,6-10,171587,99003.236361,8009.000000,8009,8009,0
+bonus_malus,100,19530,6240.873357,1320.000000,1320,1320,0
+bonus_malus,101+,7794,3571.319003,1256.000000,1256,1256,0
+bonus_malus,51-74,173662,84291.862478,7691.000000,7691,7691,0
+bonus_malus,75-99,92863,39156.289722,4585.000000,4585,4585,0
+bonus_malus,<=50,384142,225222.490903,11592.000000,11592,11592,0
+density,0-99,178971,104763.356034,5977.000000,5977,5977,0
+density,100-499,192298,104651.719394,7113.000000,7113,7113,0
+density,2000+,155116,71945.858343,6896.000000,6896,6896,0
+density,500-1999,151606,77121.901692,6458.000000,6458,6458,0
+area,A,103952,61966.137712,3364.000000,3364,3364,0
+area,B,75457,43010.753931,2633.000000,2633,2633,0
+area,C,191874,104443.163785,7093.000000,7093,7093,0
+area,D,151592,77116.921692,6458.000000,6458,6458,0
+area,E,137163,63817.104270,6122.000000,6122,6122,0
+area,F,17953,8128.754074,774.000000,774,774,0
+region,Alsace,2200,1209.115823,92.000000,92,92,0
+region,Aquitaine,31329,14322.166692,1055.000000,1055,1055,0
+region,Auvergne,5287,2322.884229,141.000000,141,141,0
+region,Basse-Normandie,10892,6657.801142,452.000000,452,452,0
+region,Bourgogne,10491,5025.098609,345.000000,345,345,0
+region,Bretagne,42120,27752.443675,1871.000000,1871,1871,0
+region,Centre,160595,102707.853386,6475.000000,6475,6475,0
+region,Champagne-Ardenne,3025,1204.881509,77.000000,77,77,0
+region,Corse,4516,1765.935399,132.000000,132,132,0
+region,Franche-Comte,1326,564.012946,38.000000,38,38,0
+region,Haute-Normandie,8784,3177.682181,220.000000,220,220,0
+region,Ile-de-France,69789,30207.161954,2591.000000,2591,2591,0
+region,Languedoc-Roussillon,35805,14736.104177,1068.000000,1068,1068,0
+region,Limousin,4567,2395.994542,197.000000,197,197,0
+region,Lorraine,12990,8113.777972,468.000000,468,468,0
+region,Midi-Pyrenees,17141,7020.108555,369.000000,369,369,0
+region,Nord-Pas-de-Calais,27284,11496.974269,944.000000,944,944,0
+region,Pays-de-la-Loire,38747,21931.151165,1576.000000,1576,1576,0
+region,Picardie,7994,3574.410221,314.000000,314,314,0
+region,Poitou-Charentes,19046,11163.408715,800.000000,800,800,0
+region,Provence-Alpes-Cotes-D'Azur,79315,35790.321015,2986.000000,2986,2986,0
+region,Rhone-Alpes,84748,45343.547286,4233.000000,4233,4233,0
+region_by_driver_age,Alsace / 18-24,114,39.972732,7.000000,7,7,0
+region_by_driver_age,Alsace / 25-34,504,230.739171,21.000000,21,21,0
+region_by_driver_age,Alsace / 35-44,651,358.380130,25.000000,25,25,0
+region_by_driver_age,Alsace / 45-54,378,216.534635,20.000000,20,20,0
+region_by_driver_age,Alsace / 55-64,262,157.949156,12.000000,12,12,0
+region_by_driver_age,Alsace / 65-74,195,135.150000,4.000000,4,4,0
+region_by_driver_age,Alsace / 75+,96,70.390000,3.000000,3,3,0
+region_by_driver_age,Aquitaine / 18-24,1227,471.492177,80.000000,80,80,0
+region_by_driver_age,Aquitaine / 25-34,6949,2758.921481,206.000000,206,206,0
+region_by_driver_age,Aquitaine / 35-44,7693,3431.335840,245.000000,245,245,0
+region_by_driver_age,Aquitaine / 45-54,6979,3293.458528,250.000000,250,250,0
+region_by_driver_age,Aquitaine / 55-64,4775,2236.235270,140.000000,140,140,0
+region_by_driver_age,Aquitaine / 65-74,2523,1403.481532,79.000000,79,79,0
+region_by_driver_age,Aquitaine / 75+,1183,727.241865,55.000000,55,55,0
+region_by_driver_age,Auvergne / 18-24,207,79.814658,12.000000,12,12,0
+region_by_driver_age,Auvergne / 25-34,1029,441.464857,28.000000,28,28,0
+region_by_driver_age,Auvergne / 35-44,1384,597.196889,25.000000,25,25,0
+region_by_driver_age,Auvergne / 45-54,1222,574.406545,41.000000,41,41,0
+region_by_driver_age,Auvergne / 55-64,982,413.604765,25.000000,25,25,0
+region_by_driver_age,Auvergne / 65-74,347,155.856515,6.000000,6,6,0
+region_by_driver_age,Auvergne / 75+,116,60.540000,4.000000,4,4,0
+region_by_driver_age,Basse-Normandie / 18-24,665,294.833113,44.000000,44,44,0
+region_by_driver_age,Basse-Normandie / 25-34,2074,1109.081258,72.000000,72,72,0
+region_by_driver_age,Basse-Normandie / 35-44,2327,1419.287673,86.000000,86,86,0
+region_by_driver_age,Basse-Normandie / 45-54,2951,1894.542187,135.000000,135,135,0
+region_by_driver_age,Basse-Normandie / 55-64,1670,1084.363121,68.000000,68,68,0
+region_by_driver_age,Basse-Normandie / 65-74,869,603.532839,29.000000,29,29,0
+region_by_driver_age,Basse-Normandie / 75+,336,252.160951,18.000000,18,18,0
+region_by_driver_age,Bourgogne / 18-24,592,227.363813,38.000000,38,38,0
+region_by_driver_age,Bourgogne / 25-34,2369,1001.090642,65.000000,65,65,0
+region_by_driver_age,Bourgogne / 35-44,2211,1029.387711,70.000000,70,70,0
+region_by_driver_age,Bourgogne / 45-54,2542,1321.624241,85.000000,85,85,0
+region_by_driver_age,Bourgogne / 55-64,1736,854.325664,53.000000,53,53,0
+region_by_driver_age,Bourgogne / 65-74,805,458.962839,27.000000,27,27,0
+region_by_driver_age,Bourgogne / 75+,236,132.343699,7.000000,7,7,0
+region_by_driver_age,Bretagne / 18-24,1849,912.511320,134.000000,134,134,0
+region_by_driver_age,Bretagne / 25-34,7790,4513.711872,304.000000,304,304,0
+region_by_driver_age,Bretagne / 35-44,9962,6446.920836,426.000000,426,426,0
+region_by_driver_age,Bretagne / 45-54,10846,7332.141805,510.000000,510,510,0
+region_by_driver_age,Bretagne / 55-64,6660,4681.700966,289.000000,289,289,0
+region_by_driver_age,Bretagne / 65-74,3500,2669.260361,146.000000,146,146,0
+region_by_driver_age,Bretagne / 75+,1513,1196.196515,62.000000,62,62,0
+region_by_driver_age,Centre / 18-24,9400,4221.009632,609.000000,609,609,0
+region_by_driver_age,Centre / 25-34,31953,17380.614890,1202.000000,1202,1202,0
+region_by_driver_age,Centre / 35-44,36847,23034.049100,1375.000000,1375,1375,0
+region_by_driver_age,Centre / 45-54,38779,25649.770151,1654.000000,1654,1654,0
+region_by_driver_age,Centre / 55-64,21886,15276.539418,803.000000,803,803,0
+region_by_driver_age,Centre / 65-74,13967,10722.772365,504.000000,504,504,0
+region_by_driver_age,Centre / 75+,7763,6423.097828,328.000000,328,328,0
+region_by_driver_age,Champagne-Ardenne / 18-24,103,39.445479,6.000000,6,6,0
+region_by_driver_age,Champagne-Ardenne / 25-34,737,283.286530,20.000000,20,20,0
+region_by_driver_age,Champagne-Ardenne / 35-44,826,304.180207,20.000000,20,20,0
+region_by_driver_age,Champagne-Ardenne / 45-54,536,228.309156,12.000000,12,12,0
+region_by_driver_age,Champagne-Ardenne / 55-64,586,251.691918,14.000000,14,14,0
+region_by_driver_age,Champagne-Ardenne / 65-74,172,70.198219,3.000000,3,3,0
+region_by_driver_age,Champagne-Ardenne / 75+,65,27.770000,2.000000,2,2,0
+region_by_driver_age,Corse / 18-24,165,56.252740,16.000000,16,16,0
+region_by_driver_age,Corse / 25-34,947,356.072931,29.000000,29,29,0
+region_by_driver_age,Corse / 35-44,1031,395.983806,23.000000,23,23,0
+region_by_driver_age,Corse / 45-54,1136,455.243783,25.000000,25,25,0
+region_by_driver_age,Corse / 55-64,732,295.058304,22.000000,22,22,0
+region_by_driver_age,Corse / 65-74,435,170.053836,17.000000,17,17,0
+region_by_driver_age,Corse / 75+,70,37.270000,0.000000,0,0,0
+region_by_driver_age,Franche-Comte / 18-24,148,54.618204,8.000000,8,8,0
+region_by_driver_age,Franche-Comte / 25-34,381,159.121895,8.000000,8,8,0
+region_by_driver_age,Franche-Comte / 35-44,323,131.141888,9.000000,9,9,0
+region_by_driver_age,Franche-Comte / 45-54,258,112.965479,5.000000,5,5,0
+region_by_driver_age,Franche-Comte / 55-64,160,74.285479,5.000000,5,5,0
+region_by_driver_age,Franche-Comte / 65-74,43,24.810000,3.000000,3,3,0
+region_by_driver_age,Franche-Comte / 75+,13,7.070000,0.000000,0,0,0
+region_by_driver_age,Haute-Normandie / 18-24,337,111.654650,16.000000,16,16,0
+region_by_driver_age,Haute-Normandie / 25-34,2044,647.932224,50.000000,50,50,0
+region_by_driver_age,Haute-Normandie / 35-44,2685,871.384772,58.000000,58,58,0
+region_by_driver_age,Haute-Normandie / 45-54,1997,755.731980,48.000000,48,48,0
+region_by_driver_age,Haute-Normandie / 55-64,1135,483.355694,26.000000,26,26,0
+region_by_driver_age,Haute-Normandie / 65-74,447,226.522862,14.000000,14,14,0
+region_by_driver_age,Haute-Normandie / 75+,139,81.100000,8.000000,8,8,0
+region_by_driver_age,Ile-de-France / 18-24,2287,816.763678,154.000000,154,154,0
+region_by_driver_age,Ile-de-France / 25-34,15466,6191.140671,565.000000,565,565,0
+region_by_driver_age,Ile-de-France / 35-44,19006,8050.873682,622.000000,622,622,0
+region_by_driver_age,Ile-de-France / 45-54,17339,7816.843877,669.000000,669,669,0
+region_by_driver_age,Ile-de-France / 55-64,10086,4597.019860,349.000000,349,349,0
+region_by_driver_age,Ile-de-France / 65-74,4142,1979.516251,170.000000,170,170,0
+region_by_driver_age,Ile-de-France / 75+,1463,755.003935,62.000000,62,62,0
+region_by_driver_age,Languedoc-Roussillon / 18-24,1358,442.428548,55.000000,55,55,0
+region_by_driver_age,Languedoc-Roussillon / 25-34,7046,2492.215765,197.000000,197,197,0
+region_by_driver_age,Languedoc-Roussillon / 35-44,8738,3491.359023,224.000000,224,224,0
+region_by_driver_age,Languedoc-Roussillon / 45-54,9391,4011.291222,352.000000,352,352,0
+region_by_driver_age,Languedoc-Roussillon / 55-64,5558,2487.260802,163.000000,163,163,0
+region_by_driver_age,Languedoc-Roussillon / 65-74,2832,1327.476814,49.000000,49,49,0
+region_by_driver_age,Languedoc-Roussillon / 75+,882,484.072002,28.000000,28,28,0
+region_by_driver_age,Limousin / 18-24,146,53.555472,9.000000,9,9,0
+region_by_driver_age,Limousin / 25-34,917,421.045741,37.000000,37,37,0
+region_by_driver_age,Limousin / 35-44,1155,636.141136,49.000000,49,49,0
+region_by_driver_age,Limousin / 45-54,1287,708.093913,64.000000,64,64,0
+region_by_driver_age,Limousin / 55-64,695,353.300951,22.000000,22,22,0
+region_by_driver_age,Limousin / 65-74,306,178.797330,11.000000,11,11,0
+region_by_driver_age,Limousin / 75+,61,45.060000,5.000000,5,5,0
+region_by_driver_age,Lorraine / 18-24,538,223.774658,24.000000,24,24,0
+region_by_driver_age,Lorraine / 25-34,2056,1014.809477,70.000000,70,70,0
+region_by_driver_age,Lorraine / 35-44,2718,1637.742976,92.000000,92,92,0
+region_by_driver_age,Lorraine / 45-54,3428,2071.289552,113.000000,113,113,0
+region_by_driver_age,Lorraine / 55-64,2004,1352.836697,61.000000,61,61,0
+region_by_driver_age,Lorraine / 65-74,1616,1284.544613,72.000000,72,72,0
+region_by_driver_age,Lorraine / 75+,630,528.780000,36.000000,36,36,0
+region_by_driver_age,Midi-Pyrenees / 18-24,439,154.344765,11.000000,11,11,0
+region_by_driver_age,Midi-Pyrenees / 25-34,3821,1429.000618,79.000000,79,79,0
+region_by_driver_age,Midi-Pyrenees / 35-44,4679,1832.339021,105.000000,105,105,0
+region_by_driver_age,Midi-Pyrenees / 45-54,3776,1600.959728,72.000000,72,72,0
+region_by_driver_age,Midi-Pyrenees / 55-64,2756,1205.372276,67.000000,67,67,0
+region_by_driver_age,Midi-Pyrenees / 65-74,1202,569.151073,27.000000,27,27,0
+region_by_driver_age,Midi-Pyrenees / 75+,468,228.941073,8.000000,8,8,0
+region_by_driver_age,Nord-Pas-de-Calais / 18-24,1526,563.876989,93.000000,93,93,0
+region_by_driver_age,Nord-Pas-de-Calais / 25-34,8847,3238.535631,269.000000,269,269,0
+region_by_driver_age,Nord-Pas-de-Calais / 35-44,7289,3040.021536,231.000000,231,231,0
+region_by_driver_age,Nord-Pas-de-Calais / 45-54,5568,2541.695813,194.000000,194,194,0
+region_by_driver_age,Nord-Pas-de-Calais / 55-64,2561,1273.883228,92.000000,92,92,0
+region_by_driver_age,Nord-Pas-de-Calais / 65-74,1062,559.535601,41.000000,41,41,0
+region_by_driver_age,Nord-Pas-de-Calais / 75+,431,279.425472,24.000000,24,24,0
+region_by_driver_age,Pays-de-la-Loire / 18-24,1826,766.664964,127.000000,127,127,0
+region_by_driver_age,Pays-de-la-Loire / 25-34,7535,3747.099566,269.000000,269,269,0
+region_by_driver_age,Pays-de-la-Loire / 35-44,11074,6368.672525,414.000000,414,414,0
+region_by_driver_age,Pays-de-la-Loire / 45-54,9788,5777.626477,450.000000,450,450,0
+region_by_driver_age,Pays-de-la-Loire / 55-64,5141,3033.459115,171.000000,171,171,0
+region_by_driver_age,Pays-de-la-Loire / 65-74,2378,1523.330177,99.000000,99,99,0
+region_by_driver_age,Pays-de-la-Loire / 75+,1005,714.298341,46.000000,46,46,0
+region_by_driver_age,Picardie / 18-24,485,197.818326,36.000000,36,36,0
+region_by_driver_age,Picardie / 25-34,2315,929.001564,89.000000,89,89,0
+region_by_driver_age,Picardie / 35-44,2065,946.259529,78.000000,78,78,0
+region_by_driver_age,Picardie / 45-54,1629,756.968441,65.000000,65,65,0
+region_by_driver_age,Picardie / 55-64,973,450.102154,23.000000,23,23,0
+region_by_driver_age,Picardie / 65-74,412,219.226545,18.000000,18,18,0
+region_by_driver_age,Picardie / 75+,115,75.033661,5.000000,5,5,0
+region_by_driver_age,Poitou-Charentes / 18-24,1024,448.625572,77.000000,77,77,0
+region_by_driver_age,Poitou-Charentes / 25-34,4039,2106.139031,154.000000,154,154,0
+region_by_driver_age,Poitou-Charentes / 35-44,4556,2678.487173,195.000000,195,195,0
+region_by_driver_age,Poitou-Charentes / 45-54,4352,2600.475354,179.000000,179,179,0
+region_by_driver_age,Poitou-Charentes / 55-64,2695,1691.223982,111.000000,111,111,0
+region_by_driver_age,Poitou-Charentes / 65-74,1588,1055.726553,46.000000,46,46,0
+region_by_driver_age,Poitou-Charentes / 75+,792,582.731051,38.000000,38,38,0
+region_by_driver_age,Provence-Alpes-Cotes-D'Azur / 18-24,2240,881.748754,161.000000,161,161,0
+region_by_driver_age,Provence-Alpes-Cotes-D'Azur / 25-34,13884,5568.753959,441.000000,441,441,0
+region_by_driver_age,Provence-Alpes-Cotes-D'Azur / 35-44,20863,9019.935647,781.000000,781,781,0
+region_by_driver_age,Provence-Alpes-Cotes-D'Azur / 45-54,19215,8776.338766,789.000000,789,789,0
+region_by_driver_age,Provence-Alpes-Cotes-D'Azur / 55-64,13408,6478.619454,468.000000,468,468,0
+region_by_driver_age,Provence-Alpes-Cotes-D'Azur / 65-74,6845,3481.066732,241.000000,241,241,0
+region_by_driver_age,Provence-Alpes-Cotes-D'Azur / 75+,2860,1583.857703,105.000000,105,105,0
+region_by_driver_age,Rhone-Alpes / 18-24,3520,1428.800841,294.000000,294,294,0
+region_by_driver_age,Rhone-Alpes / 25-34,18241,8577.584664,798.000000,798,798,0
+region_by_driver_age,Rhone-Alpes / 35-44,22490,11665.751418,1039.000000,1039,1039,0
+region_by_driver_age,Rhone-Alpes / 45-54,20631,11351.684850,1070.000000,1070,1070,0
+region_by_driver_age,Rhone-Alpes / 55-64,12630,7442.302839,618.000000,618,618,0
+region_by_driver_age,Rhone-Alpes / 65-74,5132,3386.477910,266.000000,266,266,0
+region_by_driver_age,Rhone-Alpes / 75+,2104,1490.944765,148.000000,148,148,0

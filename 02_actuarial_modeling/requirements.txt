@@ -1,0 +1,8 @@
+-r ../01_data_analysis/requirements-data.txt
+formulaic==1.2.2
+interface_meta==2.0.1
+narwhals==2.31.0
+patsy==1.0.3
+scipy==1.17.1
+statsmodels==0.15.0
+wrapt==2.5.2

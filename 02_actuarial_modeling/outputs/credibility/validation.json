@@ -1,0 +1,161 @@
+{
+  "source_revision": "e51f30edc0b8dbfe096cad2d0967d42ce3707f63",
+  "assignment_sha256": "b149cef01c5144fc526f85bf66627839652951caa7ed63df4577e7b7cc574258",
+  "rating_features": [
+    {
+      "factor": "driver_age",
+      "column": "DrivAge",
+      "levels": [
+        "18-24",
+        "25-34",
+        "35-44",
+        "45-54",
+        "55-64",
+        "65-74",
+        "75+"
+      ],
+      "reference": "35-44",
+      "edges": [
+        18.0,
+        25.0,
+        35.0,
+        45.0,
+        55.0,
+        65.0,
+        75.0,
+        null
+      ]
+    },
+    {
+      "factor": "bonus_malus",
+      "column": "BonusMalus",
+      "levels": [
+        "<=50",
+        "51-74",
+        "75-99",
+        "100",
+        "101+"
+      ],
+      "reference": "<=50",
+      "edges": [
+        0.0,
+        51.0,
+        75.0,
+        100.0,
+        101.0,
+        null
+      ]
+    }
+  ],
+  "primary_rate_table": "limited_plus_excess_p999",
+  "best_primary_variant_by_internal_deviance": "limited_plus_excess_p999",
+  "primary_candidates": [
+    "raw_experience",
+    "credibility_full_loss",
+    "limited_plus_excess_p999",
+    "credibility_plus_excess_p999"
+  ],
+  "selection_metric": "tweedie_p1_5_deviance_per_policy_year",
+  "credibility_scenario": "credibility_plus_excess_p999",
+  "sensitivity_seeds": [
+    101,
+    102,
+    103,
+    104
+  ],
+  "sparse_definition": "claims in fitting cell < small_claim_count",
+  "internal_folds": 5,
+  "fold_seed": 20261229,
+  "fold_assignment_sha256": "229a426ab492ceac0bf51e1e172743fa97f7b2325cc0a29502cb934a4106da4b",
+  "confidence": 0.95,
+  "relative_tolerance": 0.1,
+  "small_claim_count": 50,
+  "development_diagnostics": {
+    "full_loss": {
+      "process_variance": 31315190.002705093,
+      "portfolio_rate": 151.5113185401328,
+      "full_exposure": 524035.9454126327
+    },
+    "p999": {
+      "claim_amount_cap": 149651.6526700088,
+      "capped_claims": 22,
+      "total_excess_loss": 2793753.071259806,
+      "excess_rate": 9.742763207313194,
+      "process_variance": 13702704.240993982,
+      "portfolio_rate": 141.76855533281963,
+      "full_exposure": 261904.30583473435,
+      "full_exposure_tol05": 1047617.2233389374,
+      "full_exposure_tol15": 116401.91370432639
+    },
+    "p99": {
+      "claim_amount_cap": 16949.435899999986,
+      "capped_claims": 212,
+      "total_excess_loss": 10126213.309200004,
+      "excess_rate": 35.31353557091242,
+      "process_variance": 1693039.494540387,
+      "portfolio_rate": 116.19778296922041,
+      "full_exposure": 48168.99525317857
+    }
+  },
+  "holdout_uncertainty": {
+    "bootstrap_replicates": 2000,
+    "seed": 20261230,
+    "oe_95": {
+      "poisson_gamma_glm": [
+        0.9178929732696024,
+        2.4414930610609806
+      ],
+      "raw_experience": [
+        0.9163819934225556,
+        2.4377240287917985
+      ],
+      "credibility_plus_excess_p999": [
+        0.9079219325933434,
+        2.4277563743689443
+      ],
+      "limited_plus_excess_p999": [
+        0.914527189352015,
+        2.436858064837977
+      ],
+      "constant": [
+        0.9164524114693744,
+        2.454144031643788
+      ]
+    },
+    "deviance_difference_95": {
+      "credibility_plus_excess_p999_minus_poisson_gamma_glm": [
+        0.15693560245018257,
+        14.455187759967707
+      ],
+      "credibility_plus_excess_p999_minus_raw_experience": [
+        -0.26886986181604183,
+        22.81974047128792
+      ],
+      "credibility_plus_excess_p999_minus_constant": [
+        -30.075828397895634,
+        -2.0693141958375785
+      ],
+      "limited_plus_excess_p999_minus_poisson_gamma_glm": [
+        -2.651703761349318,
+        0.6455615280009757
+      ],
+      "limited_plus_excess_p999_minus_raw_experience": [
+        -0.36171238321492216,
+        6.08065061571717
+      ],
+      "limited_plus_excess_p999_minus_constant": [
+        -47.38473761956351,
+        -2.6651019092496466
+      ],
+      "poisson_gamma_glm_minus_raw_experience": [
+        -0.8571192438221944,
+        8.499173909052036
+      ],
+      "poisson_gamma_glm_minus_constant": [
+        -44.63929043252054,
+        -2.474194790846214
+      ]
+    }
+  },
+  "rate_table_sha256": "8d76e5a3caed3ecf8bb3051c981d3f4c1ecf412ce1dac653f2e0cdc920fabf38"
+}

@@ -1,0 +1,9 @@
+{
+  "source_revision": "e51f30edc0b8dbfe096cad2d0967d42ce3707f63",
+  "split_seed": 20261226,
+  "assignment_sha256": "b149cef01c5144fc526f85bf66627839652951caa7ed63df4577e7b7cc574258",
+  "eda_policy_count": 542393,
+  "holdout_policy_count": 135598,
+  "bootstrap_seed": 20261227,
+  "bootstrap_replicates": 2000
+}

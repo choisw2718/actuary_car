@@ -1,0 +1,3 @@
+-r ../01_data_analysis/requirements-data.txt
+scipy==1.17.1
+lightgbm==4.6.0
